@@ -1,0 +1,13 @@
+{
+  "name": "kynetic-collections-os",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "build:web": "npm run build --workspace=apps/web",
+    "build:api": "npm run build --workspace=apps/api",
+    "type-check": "npm run type-check --workspace=apps/web && npm run type-check --workspace=apps/api"
+  }
+}
